@@ -1,0 +1,6 @@
+{
+  "name": "Easy Game",
+  "description": "An incredibly satisfying, zen-like glowing pop reaction game with dynamic visual effects and custom synthesizer sounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
